@@ -34,7 +34,7 @@
 ### 📌 Pinned work
 | Project | What it does |
 |---|---|
-| [DataPilot](https://github.com/ShadowOO7/DataPilot-multi-agent-AI-data-analyst) | Multi-agent AI data analyst: LangGraph + MCP, DuckDB, self-correcting SQL, eval harness, Streamlit UI |
+| [AskMyData](https://askmydata-ask-your-spreadsheet-in-plain-english-37rmutmvi47ujv.streamlit.app) | Multi-agent AI data analyst: LangGraph + MCP, DuckDB, self-correcting SQL, eval harness, Streamlit UI |
 | [Unified-MEL](https://github.com/ShadowOO7/Unified-MEL) | Multimodal entity linking framework (thesis work): LLaMA-3, LLaVA, embedding retrieval |
 | [AskMyDoc](https://github.com/ShadowOO7/AskMyDoc-RAG-System-for-Research-Papers) | Hybrid RAG system, citation-grounded, no hallucinated answers |
 | [Face Mask Detector](https://github.com/ShadowOO7/Real-Time-Face-Mask-Detector-With-E-mail-Alert-) | Real-time OpenCV + MobileNetV2, 95–97% accuracy, published paper |
